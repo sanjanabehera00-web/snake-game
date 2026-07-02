@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Wild Snake</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="game">
+
+
+<h1>🐍 WILD SNAKE</h1>
+
+
+<div class="score">
+
+Score:
+<span id="score">0</span>
+
+</div>
+
+
+
+<canvas id="gameCanvas"
+width="400"
+height="400">
+</canvas>
+
+
+
+<!-- MOBILE CONTROLS -->
+
+<div class="mobileControls">
+
+<button onclick="mobileMove('UP')">
+⬆️
+</button>
+
+
+<div>
+
+<button onclick="mobileMove('LEFT')">
+⬅️
+</button>
+
+
+<button onclick="mobileMove('DOWN')">
+⬇️
+</button>
+
+
+<button onclick="mobileMove('RIGHT')">
+➡️
+</button>
+
+
+</div>
+
+</div>
+
+
+
+<button id="restart">
+
+RESTART
+
+</button>
+
+
+<p>
+Arrow keys / Touch buttons
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- GAME OVER POPUP -->
+
+
+<div id="gameOver">
+
+
+<div class="gameOverBox">
+
+
+<h2>
+GAME OVER
+</h2>
+
+
+<div class="deadSnake">
+🐍
+</div>
+
+
+<p>
+
+Score:
+<span id="finalScore">
+0
+</span>
+
+</p>
+
+
+
+<button id="playAgain">
+
+PLAY AGAIN
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="game.js"></script>
+
+
+</body>
+
+</html>
